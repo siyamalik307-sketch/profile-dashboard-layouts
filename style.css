@@ -1,0 +1,101 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+/* ---------- Part 1: Profile dashboard ---------- */
+.container {
+  width: 80%;
+  min-height: 80vh;
+  margin: 0 auto;
+  background-color: lightblue;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile-card {
+  width: 25rem;
+  padding: 20px;
+  background-color: white;
+  text-align: center;
+  border: 1px solid gray;
+}
+
+h1 {
+  font-size: 2rem;
+}
+
+p {
+  font-size: 1em;
+}
+
+.profile-img {
+  width: 30%;
+}
+
+button {
+  padding: 0.8em 1.5em;
+}
+
+/* ---------- Boxes used in both layouts ---------- */
+.box {
+  padding: 20px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.header { background-color: lightblue; }
+.sidebar { background-color: pink; }
+.content1, .main { background-color: lightgreen; }
+.content2, .box1 { background-color: bisque; }
+.box2 { background-color: plum; }
+.box3 { background-color: paleturquoise; }
+.footer { background-color: lavender; }
+
+/* ---------- Part 2: Flexbox layout ---------- */
+.flex-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.flex-middle {
+  display: flex;
+  gap: 10px;
+}
+
+.sidebar {
+  flex: 1;
+}
+
+.flex-content {
+  flex: 3;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.flex-content .box {
+  flex: 1;
+}
+
+/* ---------- Part 3: Grid layout ---------- */
+.grid-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-areas:
+    "header header header"
+    "sidebar main main"
+    "box1 box2 box3"
+    "footer footer footer";
+  gap: 10px;
+}
+
+.grid-layout .header  { grid-area: header; }
+.grid-layout .sidebar { grid-area: sidebar; }
+.grid-layout .main    { grid-area: main; }
+.grid-layout .box1    { grid-area: box1; }
+.grid-layout .box2    { grid-area: box2; }
+.grid-layout .box3    { grid-area: box3; }
+.grid-layout .footer  { grid-area: footer; background-color: lightgray; }
